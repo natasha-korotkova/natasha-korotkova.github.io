@@ -43,6 +43,7 @@ My research program centers on knowledge and belief: (i) the many means language
 
 ## News
 
+* May 2027. Come join us in Boston for a workshop on [\[Language and Experience\]](https://natasha-korotkova.github.io/experience2027.html) at MIT!
 * January 2027. TBA. Invited talk, Institute of Linguistics, Heinrich-Heine-Universität Düsseldorf, Germany.
 * December 2026. "How event structure determines content backgrounding: the case of subjective _find_". Poster at [the 25th Amsterdam Colloquium](https://events.illc.uva.nl/AC/AC2026/). (joint work w/ Pranav Anand)
 * November 2026. New paper: "Hearsay and (non-)endorsement". _Languages_ 11. [\[paper\]](https://doi.org/10.3390/languages11110244)
