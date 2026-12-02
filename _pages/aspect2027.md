@@ -23,7 +23,7 @@ gap. Attitude verbs are fascinating not only because of their complex syntax and
 because they are verbs, and as such should be studied in a broader context of ordinary, non-attitude
 predicates. Our goal for the workshop is to uncover new work in the area by assembling researchers
 working on attitudinal meaning from this less common angle, with special priority given to work in
-progress from junior colleagues.</p>
+progress from junior colleagues (it can be you!). Come join us in Utrecht!</p>
 
 <p>Invited speakers:</p> 
 
@@ -31,11 +31,7 @@ progress from junior colleagues.</p>
 <li><a href="https://www.tcd.ie/psychology/people/academic-staff/rmbyrne/">Tanya Bondarenko</a> (Harvard)</li>
 <li><a href="">XX</a> (XX)</li>
 
-<br>
-
-<br>
-
-<p></p> 
+<p>The workshop is financially supported by the <a href="https://vanriemsdijkfoundation.org/">Van Riemsdijk Foundation</a>.</p>
 
 <br>
 
