@@ -2,14 +2,14 @@
 layout: page
 permalink: ai2022-program.html
 title: ai2022-program
+lake_pic: lake-pics/swan-lake.jpeg
 nav: false
 ---
   
 
 <div align="justify">
 
-    <img style="width: 740px;" alt="" src="swan-lake.jpeg" hspace="25" vspace="25">
-      <!-- <p style="text-align:right;"><small>Evolution Lake, California, USA</small></p>-->
+   
     
     
 
