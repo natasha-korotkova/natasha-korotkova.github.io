@@ -14,6 +14,8 @@ nav: false
 
 <p><b>Where</b>: Utrecht University, the Netherlands</p>
 
+<br>
+
 <p>This workshop, financially supported by the <a href="https://vanriemsdijkfoundation.org/">Van Riemsdijk Foundation</a>, is devoted to the lexical aspect of attitude predicates. It addresses the issues related to
 the event-structural properties of verbs like “believe” and seeks to understand how these properties link,
 on the one hand, to the building blocks of attitudinal meaning (e.g., modality) and, on the other, to their
@@ -25,11 +27,15 @@ predicates. Our goal for the workshop is to uncover new work in the area by asse
 working on attitudinal meaning from this less common angle, with special priority given to work in
 progress from junior colleagues (it can be you!). Come join us in Utrecht!</p>
 
+<br>
+
 <p>Invited speakers:</p> 
 
 <style>li{margin-left:1.5em}</style>
 <li><a href="https://www.tcd.ie/psychology/people/academic-staff/rmbyrne/">Tanya Bondarenko</a> (Harvard)</li>
 <li><a href="">XX</a> (XX)</li>
+
+<br>
 
 <details><summary>Detailed description</summary><br>
 
