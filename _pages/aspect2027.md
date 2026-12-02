@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /aspect2027.html
-title: aspect2027
+title: aspect & attitudes 2027
 lake_pic: lake-pics/canals.jpg
 nav: false
 ---
