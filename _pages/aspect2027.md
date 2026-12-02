@@ -1,6 +1,6 @@
 ---
 layout: page
-permalink: /aspect.html
+permalink: /aspect2027.html
 title: aspect2027
 lake_pic: lake-pics/canals.jpg
 nav: false
