@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /experience2027.html
-title: experience2027
+title: language & experience 2027
 lake_pic: lake-pics/lake-mit-workshop.jpg
 nav: false
 ---
