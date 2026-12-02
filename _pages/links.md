@@ -9,7 +9,7 @@ lake_pic: lake-pics/lake-links.jpg
 
 <details><summary>mailing lists</summary>
 
-    
+    <br>
         <LI><a href="https://linguistlist.org/" target="_blank">LinguistList</a>: all things linguistics</LI>
         <LI><a href="https://www.liverpool.ac.uk/philosophy/philos-l/" target="_blank">Liverpool Philosophy</a>: all things philosophy</LI>
         <LI><a href="https://www.phil-fak.uni-duesseldorf.de/asw/gfs/english/semantik.html" target="_blank">Semantik</a>: all things semantics</LI>
@@ -21,8 +21,9 @@ lake_pic: lake-pics/lake-links.jpg
     
     
 <details><summary>open access and open science</summary>
-        
-        The Open Access movement is gaining momentum in linguistics, its ultimate goal being to provide access to published research to everyone regardless of their institutional affiliation.
+
+        <br>
+        <p>The Open Access movement is gaining momentum in linguistics, its ultimate goal being to provide access to published research to everyone regardless of their institutional affiliation.</p>
         
         <li><a href="https://oaling.wordpress.com/" target="_blank">OA journals in linguistics</a> (list maintained by my Konstanz colleague <a href="http://walkden.space/">George Walkden</a>)</li>
         <li><a href="https://langsci-press.org/" target="_blank">Language Science Press</a>: OA scholarly publisching house</li>
@@ -31,8 +32,9 @@ lake_pic: lake-pics/lake-links.jpg
     
 <details>
     <summary>online repositories for papers and data</summary>
-        
-        Free online repositories promote early research dissemination.
+
+        <br>
+        <p>Free online repositories promote early research dissemination.</p>
 
 <LI><a href="http://ling.auf.net/lingbuzz" target="_blank">LingBuzz</a>: papers in linguistics</LI>
 <li><a href="http://roa.rutgers.edu/" target="_blank">Rutgers Optimality Archive</a>: work on optimality theory, mostly phonology</li>        
@@ -47,7 +49,8 @@ lake_pic: lake-pics/lake-links.jpg
     
 <details>
         <summary>summer schools</summary>
-    
+
+    <br>
      <p>Below I list some of the summer schools I have good knowledge of. The list is not exhaustive, and I'm sure there are other events! Here is a <a href="https://www.summerschoolsineurope.eu/">resource</a> that lists summer schools in Europe in a variety of fields, not limited to linguistics or philosophy. </p>   
      
         <LI><a href="http://www.folli.info/?page_id=45">ESSLLI</a>: European Summer School in Language, Logic and Information, courses on the interface between linguistics, logic and computation (annual, two weeks)</LI>
@@ -56,7 +59,7 @@ lake_pic: lake-pics/lake-links.jpg
         <LI><a href="https://linguistics.philology.uoc.gr/">Creteling: Crete Summer School of Linguistics</a> all core areas of linguistics (annual)</LI>
         <LI><a href="https://conferences.uoa.gr/event/61/">Naxos Summer School on Diachronic Linguistics</a> (annual)</LI>
         <LI><a href="http://www.nyi.spb.ru/">NYI</a>: The New York&#8212;Saint Petersburg Institute of Linguistics, Cognition and Culture (annual; recent editions held online)</LI>
-        <LI><a href="http://www.eggschool.org/">EGG</a>: the Eastern Generative Grammar summer school (annual, two weeks)</LI>
+        <LI><a href="https://ovaschool.github.io/">OVA</a>: Omnes Voces Acceptamus, a new and improved version of the Eastern Generative Grammar summer school (annual, two weeks)</LI>
      <LI><a href="https://lotschool.nl/summer-winter-schools/">LOT</a> summer and winter schools: organized by the Netherlands Graduate School in Linguistics, hosted on rotating basis in the Netherlands and Flanders (twice per year, two weeks)</LI>     
         <LI><a href="https://summeruniversity.ceu.edu/">Central European University's Summer University</a>: a series of intensive classes in social sciences and humanities, including philosophy (Budapest, annual)</LI>
         <LI><a href="https://www.mathsummer.philosophie.uni-muenchen.de/index.html">Summer School on Mathematical Philosophy for Female Students</a>: Munich Center for Mathematical Philosophy (annual)</LI>
@@ -70,6 +73,8 @@ lake_pic: lake-pics/lake-links.jpg
     
     
 <details><summary>general resources</summary>
+
+<br>
 
 <LI><a href="http://lambdacalculator.com/" target="_blank">Is this a good time for formal semantics?</a> (a short video interview with Barbara Partee)</LI>
     <li><a href="https://web.stanford.edu/class/linguist130a/2022/">Introduction to Semantics and Pragmatics</a>: online class by Chris Potts, including readings, assignments and YouTube videos</li>
@@ -98,6 +103,7 @@ lake_pic: lake-pics/lake-links.jpg
 
 <details><summary>cross-linguistic resources and tools</summary>
     
+    <br>
     
     <LI><a href="https://www.ethnologue.com/" target="_blank">Ethnologue</a>: comprehensive information about each language and language family</LI>
     <LI><a href="http://ewave-atlas.org/" target="_blank">EWAVE</a>: the Electronic World Atlas of the Varieties of English</LI>
@@ -113,6 +119,8 @@ lake_pic: lake-pics/lake-links.jpg
     
    
 <details><summary>podcasts</summary>
+
+<br>
         
 <li><a href="https://lingthusiasm.com/" target="_blank">Lingthusiasm</a>: all things lingustics, for everyone</li>
 <li><a href="https://www.accentricity-podcast.com/">Accentricity</a>: issues related to language and identity</li>
@@ -129,7 +137,8 @@ lake_pic: lake-pics/lake-links.jpg
     
 <details>   
 <summary>for non-specialists</summary>
-     
+
+     <br>
       
 <li><a href="https://www.linguisticsociety.org/what-linguistics"  target="_blank">What is linguistics</a>: from the Linguistic Society of America</li>
 <li><a href="https://www.coursera.org/learn/human-language"  target="_blank">Miracles of Human Language</a>: a free online introduction to linguistics (Coursera also offers an optional certificate for a fee, but the class is free otherwise)</li>
@@ -158,7 +167,7 @@ lake_pic: lake-pics/lake-links.jpg
 <details>
 <summary>bias (gender and otherwise) </summary>
         
-            
+      <br>      
         <!--<p>Gender bias in academia is alive and well: one example, another example and <a href="https://www.washingtonpost.com/blogs/monkey-cage/files/2013/10/Gender-Gap-Articles.pdf?noredirect=on">a comprehensive report on the gender gap</a>.</p>-->
         
         
@@ -178,7 +187,7 @@ lake_pic: lake-pics/lake-links.jpg
 <!-- 
 <details><summary>personal</summary>
 
-    
+    <br>
     
 <p>There is a tendency in academia to pigeonhole people as having just one identity, which is wrong on many levels. Besides being a linguist, I am also a photographer and an outdoor addict, as the footage below shows. I love human-propelled travel in many forms, ideally <a href="https://flic.kr/p/RhP3oL" target="_blank">in the Alps</a> or <a href="https://www.flickr.com/gp/57449897@N07/73Q22s" target=_"blank">out West</a>.</p>
     
@@ -201,6 +210,8 @@ lake_pic: lake-pics/lake-links.jpg
     
 <details>
 <summary>lightweight backpacking</summary>
+
+<br>
     
 <p>I love human-propelled travel in all forms, but long-distance hiking is my absolute passion. Here are some resources that can get one started and hopefully help to avoid some newbie mistakes: gear lists, recommendations, how-to's, trip reports and the general philosophy of being safe in the outdoors with less. If you've never backpacked, start <a href="https://andrewskurka.com/beginner-first-time-backpackers-advice-info-tips-resources/">here</a>. Happy trails!</p>
 
