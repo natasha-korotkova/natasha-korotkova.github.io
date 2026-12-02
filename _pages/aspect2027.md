@@ -105,7 +105,7 @@ outside of Western Europe. Please don't hesitate to get in touch closer to the d
 
    
 
-<details> <summary>Practical information</summary> <br> 
+<details> <summary>Venue</summary> <br> 
   
   <br>
 <p>TBA</p>
