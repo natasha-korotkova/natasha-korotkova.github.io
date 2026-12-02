@@ -6,11 +6,11 @@ lake_pic: lake-pics/canals.jpg
 nav: false
 ---
   
-<h2>Workshop "Aspect and "</h2>
+<h2>Workshop "Aspect and attitudes"</h2>
 
-<p><b>Organizers</b>: <a href="https://sites.google.com/site/franzenils/" target="_blank">Ashwini Deo</a> (University of Graz, Austria), <a href="https://natasha-korotkova.github.io/" target="_blank">Natasha Korotkova</a> (Utrecht University, Netherlands) and <a href="https://deniz.fr/" target="_blank">Deniz Özyıldız</a> (University of Stuttgart, Germany)</p>
+<p><b>Organizers</b>: <a href="https://www.semanticscholar.org/author/Ashwini-Deo/48836744" target="_blank">Ashwini Deo</a> (University of Graz, Austria), <a href="https://natasha-korotkova.github.io/" target="_blank">Natasha Korotkova</a> (Utrecht University, Netherlands) and <a href="https://deniz.fr/" target="_blank">Deniz Özyıldız</a> (University of Stuttgart, Germany)</p>
 
-<p><b>When</b>: May XXX, 2027</p>
+<p><b>When</b>: May XX--XX, 2027</p>
 
 <p><b>Where</b>: Utrecht University, the Netherlands</p>
 
@@ -91,6 +91,9 @@ verbs of knowledge, belief, desire);</li>
 <br>
 
 <p><b>Format:</b></p>
+
+<p>We explicitly welcome work in progress! Furthermore, even if you have submitted to a major conference in semantics, you still can, and are in fact encouraged, to submit to this workshop. Our main goal is to build a platform for researchers interested in aspect and attitudes, and in intersections of logical and lexical semantics. Note that we also have limited funds to support travel and accommodation for junior researchers, especially for those coming from
+outside of Western Europe. Please don't hesitate to get in touch closer to the date to discuss this!</p>
 
 <p>We anticipate having eight to ten refereed talks, with the possibility of a poster session. All submissions must be made through OpenReview at this address XX. If you’re planning to submit, please make sure you create an OpenReview account in advance if you don’t have it yet, as it takes a bit of time.
 </p>
