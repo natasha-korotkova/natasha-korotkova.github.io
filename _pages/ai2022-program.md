@@ -1,6 +1,6 @@
 ---
 layout: page
-permalink: /ai2022-program/
+permalink: ai2022-program.html
 title: ai2022-program
 nav: false
 ---
