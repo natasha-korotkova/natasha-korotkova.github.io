@@ -106,10 +106,18 @@
 "funding":[
 
 {
+"title": "Workshop grant "Aspect and atttitudes" ",
+"awarder": "The Van Riemsdijk Foundation",
+"startDate": "2026",
+"endDate": "2027"
+},
+	
+	
+{
 "title": "The grammar of opinion",
 "awarder": "Open Competition SSH XS, Dutch Research Council (NWO)",
 "startDate": "2025",
-"endDate": "2026"
+"endDate": "2027"
 },
 
 {
@@ -181,6 +189,14 @@
 "url":"https://natasha-korotkova.github.io/experience2027.html" 
 },
 
+{"name": "Aspect and Attitudes",
+"date": "2027",
+"institution":"Utrecht University",
+"location":"Utrecht, Netherlands",
+"summary":"Co-organized with A.Deo, D.Özyıldız",
+"url":"https://natasha-korotkova.github.io/aspect2027.html" 
+},	
+	
 	
 {"name": "Conceptual Structure of Attitudes",
 "date": "2026",
