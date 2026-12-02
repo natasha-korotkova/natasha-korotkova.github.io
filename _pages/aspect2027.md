@@ -1,0 +1,128 @@
+---
+layout: page
+permalink: /aspect.html
+title: aspect2027
+lake_pic: lake-pics/canals.jpg
+nav: false
+---
+  
+<h2>Workshop "Aspect and "</h2>
+
+<p><b>Organizers</b>: <a href="https://sites.google.com/site/franzenils/" target="_blank">Ashwini Deo</a> (University of Graz, Austria), <a href="https://natasha-korotkova.github.io/" target="_blank">Natasha Korotkova</a> (Utrecht University, Netherlands) and <a href="https://deniz.fr/" target="_blank">Deniz Özyıldız</a> (University of Stuttgart, Germany)</p>
+
+<p><b>When</b>: May XXX, 2027</p>
+
+<p><b>Where</b>: Utrecht University, the Netherlands</p>
+
+<p>This workshop is devoted to the lexical aspect of attitude predicates. It addresses the issues related to
+the event-structural properties of verbs like “believe” and seeks to understand how these properties link,
+on the one hand, to the building blocks of attitudinal meaning (e.g., modality) and, on the other, to their
+syntax (e.g., argument structure and complement selection). With few exceptions, this topic has remained under the radar both in the vast literatures on
+aspect and on propositional attitude reports. The workshop, the first of its kind, aims at redressing this
+gap. Attitude verbs are fascinating not only because of their complex syntax and semantics, but also
+because they are verbs, and as such should be studied in a broader context of ordinary, non-attitude
+predicates. Our goal for the workshop is to uncover new work in the area by assembling researchers
+working on attitudinal meaning from this less common angle, with special priority given to work in
+progress from junior colleagues.</p>
+
+<p>Invited speakers:</p> 
+
+<style>li{margin-left:1.5em}</style>
+<li><a href="https://www.tcd.ie/psychology/people/academic-staff/rmbyrne/">Tanya Bondarenko</a> (Harvard)</li>
+<li><a href="">XX</a> (XX)</li>
+
+<br>
+
+<br>
+
+<p></p> 
+
+<br>
+
+
+<details><summary>Detailed description</summary><br>
+
+<p>Recent years have seen a steady interest in the fine-grained semantics of attitude predicates that draws
+on the material of an array of languages (Georgian, Koryak, Navajo, Nez Perce, Turkish, to name a few)
+and pays serious attention to the interaction between verb meaning and the syntactic shape of the
+complement, with a special focus on issues such as mood choice, syntax-driven meaning alternations,
+and question embedding. This line of research seeks to identify broad
+classes within attitude predicates and to establish correlations between their different properties, and resulted in the creation of several
+databases annotated for syntactic and semantic features. However, this fruitful research agenda is largely
+disconnected from the vast body of work within lexical semantics on the nature of verbal meaning.</p>
+
+<p>Even since the early days of lexical semantics and up to its more modern versions, one of the central lines of inquiry has been to identify natural classes within different lexical categories and to connect nuances of word meaning to a more general conceptual architecture and
+extralinguistic reality, with an eye of determining building blocks of both language and cognition. In particular, there is a
+well-established tradition of examining verb classes and parameterizing their linguistic differences via the
+concepts they lexicalize. Particular attention is paid to grammatical alternations and the underlying differences in argument structure and event structure. Lexical aspect, or Aktionsart, has played a key role in the development of verbal semantics. It
+is essential for grouping verbs into meaningful categories, and is instrumental in understanding the
+language-reality mapping and the conceptual underpinnings of verbal meaning. However,
+most of these debates focus on verbs that do not take clausal predicates, as attitude predicates have
+been largely excluded from these lively discussions,
+to the detriment to a proper understanding both of aspectual classes and of attitudes.</p>
+  
+<p>Summing up, the aspectual properties of attitude predicates and any possible connections between the
+aspectual class and the verb’s general linguistic profile (e.g., the semantic behavior of knowledge verbs
+vs. belief verbs, or the role of aspect in clausal complementation) remain virtually understudied even for
+English. More generally, formal semantics on the one hand and lexical semantics on the other have been
+advancing in parallel without much interaction. By bringing the importance of the lexical facets of attitude
+predicates to the fore, we also hope to bring those two branches of linguistics closer together.</p>
+
+<p>We welcome contributions addressing the following topics (the list is non-exhaustive):</p>
+
+<br>
+
+<li>aspectual differences between, and within, known attitude classes (inquisitive and deliberative verbs,
+verbs of knowledge, belief, desire);</li>
+<li>the role of aspect in complement selection (DP vs. CP complementation, question embedding);</li>
+<li>causal underpinnings of telicity in the attitudinal domain;</li>
+<li>event composition of attitudes as a window on their argument structure;</li>
+<li>cross-linguistic comparison.</li>
+
+</details>
+
+<details> <summary>Practical information about submissions</summary> <br> 
+  
+  <p><b>Important dates:</b></p>
+<br>
+<li>Submission deadline: XXX</li>
+<li>Notification of acceptance: XXXX</li>
+
+<br>
+
+<p><b>Format:</b></p>
+
+<p>We anticipate having eight to ten refereed talks, with the possibility of a poster session. All submissions must be made through OpenReview at this address XX. If you’re planning to submit, please make sure you create an OpenReview account in advance if you don’t have it yet, as it takes a bit of time.
+</p>
+  
+ <p>Abstracts can have up to two pages of main text, with an optional third page exclusively for figures, tables, and fully glossed and translated example sentences in languages other than English.  Authors should exercise good judgment when formatting their abstracts: we don't impose any specific formatting constraints, but we expect abstracts to be readable in a comfortable manner (if we can’t read it, we can’t review it).  Authors are welcome to include only selected references, skipping bibliographic information about well-known classics in the field.</p>
+
+<p>Each author may submit either (A) one single-authored abstract; (B) one single-authored abstract and one multiple-authored abstract; or (C) two multiple-authored abstracts.</p>
+
+<p>Every submission will be considered first and foremost as a possible talk, but authors will be asked to indicate at the moment of submission whether they wish for their abstract to be considered for the possible poster session in addition. </p>
+ </details>
+
+
+   
+
+<details> <summary>Practical information</summary> <br> 
+  
+  <br>
+<p>TBA</p>
+
+<br>
+
+ </details>
+
+<details> <summary>Program</summary> 
+
+  <br>
+<p>TBA</p>
+
+<br>
+  
+ </details> 
+
+
+<br>
+<br>
