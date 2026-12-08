@@ -10,7 +10,7 @@ nav: false
 
 <p><b>Organizers</b>: <a href="https://www.semanticscholar.org/author/Ashwini-Deo/48836744" target="_blank">Ashwini Deo</a> (University of Graz, Austria), <a href="https://natasha-korotkova.github.io/" target="_blank">Natasha Korotkova</a> (Utrecht University, Netherlands) and <a href="https://deniz.fr/" target="_blank">Deniz Özyıldız</a> (University of Stuttgart, Germany)</p>
 
-<p><b>When</b>: May XX--XX, 2027</p>
+<p><b>When</b>: May 20--21, 2027</p>
 
 <p><b>Where</b>: Utrecht University, the Netherlands</p>
 
@@ -32,8 +32,8 @@ progress from junior colleagues (it can be you!). Come join us in Utrecht!</p>
 <p>Invited speakers:</p> 
 
 <style>li{margin-left:1.5em}</style>
-<li><a href="https://www.tcd.ie/psychology/people/academic-staff/rmbyrne/">Tanya Bondarenko</a> (Harvard)</li>
-<li><a href="">XX</a> (XX)</li>
+<li><a href="https://tatiana-bondarenko.github.io/">Tanya Bondarenko</a> (Harvard)</li>
+<li><a href="">XX</a> Karolina Zuchewicz (Leipzig)</li>
 
 <br>
 
@@ -82,8 +82,9 @@ verbs of knowledge, belief, desire);</li>
   
   <p><b>Important dates:</b></p>
 <br>
-<li>Submission deadline: XXX</li>
-<li>Notification of acceptance: XXXX</li>
+<li>Submission deadline: February 20, 2027</li>
+<li>Early bird submission deadline: if you need a visa, submit as early as you can, the portal will be open, and we will process your submissions more quickly (or just get in touch with us and we'll find a solution)</li>
+<li>Notification of acceptance: late March 2027</li>
 
 <br>
 
