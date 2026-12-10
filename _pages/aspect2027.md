@@ -33,7 +33,7 @@ progress from junior colleagues (it can be you!). Come join us in Utrecht!</p>
 
 <style>li{margin-left:1.5em}</style>
 <li><a href="https://tatiana-bondarenko.github.io/">Tanya Bondarenko</a> (Harvard)</li>
-<li> Karolina Zuchewicz (Leipzig)</li>
+<li><a href="https://www.uni-leipzig.de/personenprofil/mitarbeiter/juniorprof-dr-karolina-zuchewicz">Karolina Zuchewicz (Leipzig)</a></li>
 
 <br>
 
