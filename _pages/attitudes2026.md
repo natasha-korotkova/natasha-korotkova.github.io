@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /attitudes2026.html
-title: conceptual structure of attitudes
+title: conceptual structure of attitudes 2026
 lake_pic: lake-pics/lake-att-workshop.jpg
 nav: false
 ---
