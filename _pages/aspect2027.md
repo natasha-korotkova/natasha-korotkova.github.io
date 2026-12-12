@@ -13,6 +13,7 @@ nav: false
 <p><b>When</b>: May 20--21, 2027</p>
 
 <p><b>Where</b>: Utrecht University, the Netherlands</p>
+<p><b>Submission deadline:</b> February 20, 2027; please submit early or otherwise get in touch with us if you need a visa!</p>
 
 <br>
 
@@ -27,13 +28,16 @@ predicates. Our goal for the workshop is to uncover new work in the area by asse
 working on attitudinal meaning from this less common angle, with special priority given to work in
 progress from junior colleagues (it can be you!). Come join us in Utrecht!</p>
 
+<p>Important: we have some funds to support travel and accommodation for junior researchers, especially for those coming from
+outside of Western Europe. Please don't hesitate to get in touch closer to the date to discuss this!</p>
+
 <br>
 
 <p>Invited speakers:</p> 
 
 <style>li{margin-left:1.5em}</style>
 <li><a href="https://tatiana-bondarenko.github.io/">Tanya Bondarenko</a> (Harvard)</li>
-<li><a href="https://www.uni-leipzig.de/personenprofil/mitarbeiter/juniorprof-dr-karolina-zuchewicz">Karolina Zuchewicz (Leipzig)</a></li>
+<li><a href="https://www.uni-leipzig.de/personenprofil/mitarbeiter/juniorprof-dr-karolina-zuchewicz">Karolina Zuchewicz</a> (Leipzig)</li>
 
 <br>
 
@@ -90,10 +94,9 @@ verbs of knowledge, belief, desire);</li>
 
 <p><b>Format:</b></p>
 
-<p>We explicitly welcome work in progress! Furthermore, even if you have submitted to a major conference in semantics, you still can, and are in fact encouraged, to submit to this workshop. Our main goal is to build a platform for researchers interested in aspect and attitudes, and in intersections of logical and lexical semantics. Note that we also have limited funds to support travel and accommodation for junior researchers, especially for those coming from
-outside of Western Europe. Please don't hesitate to get in touch closer to the date to discuss this!</p>
+<p>We explicitly welcome work in progress! Furthermore, even if you have submitted to a major conference in semantics, you still can, and are in fact encouraged, to submit to this workshop. Our main goal is to build a platform for researchers interested in aspect and attitudes, and in intersections of logical and lexical semantics.</p>
 
-<p>We anticipate having eight to ten refereed talks, with the possibility of a poster session. All submissions must be made through OpenReview at this address XX. If you’re planning to submit, please make sure you create an OpenReview account in advance if you don’t have it yet, as it takes a bit of time.
+<p>We anticipate having eight to ten refereed talks, with the possibility of a poster session. All submissions must be made through OpenReview. If you’re planning to submit, please make sure you create an OpenReview account in advance if you don’t have it yet, as it takes a bit of time.
 </p>
   
  <p>Abstracts can have up to two pages of main text, with an optional third page exclusively for figures, tables, and fully glossed and translated example sentences in languages other than English.  Authors should exercise good judgment when formatting their abstracts: we don't impose any specific formatting constraints, but we expect abstracts to be readable in a comfortable manner (if we can’t read it, we can’t review it).  Authors are welcome to include only selected references, skipping bibliographic information about well-known classics in the field.</p>
