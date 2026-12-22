@@ -85,11 +85,10 @@ verbs of knowledge, belief, desire);</li>
 
 <details> <summary>Practical information about submissions</summary> <br> 
   
-  <p><b>Important dates:</b></p>
+  <p><b>Key dates:</b></p>
 <br>
-<li>Submission: email to aspectandattitudes@proton.me</li>
-<li>Вeadline: February 22, 2027</li>
-<li>Early bird deadline: if you need a visa, submit as early as you can, and we promise to process your submissions more quickly (or just get in touch with us and we'll find a solution)</li>
+<li>Submission deadline: February 22, 2027</li>
+<li>Early bird submission deadline: if you need a visa, submit as early as you can, and we promise to process your submissions more quickly (or just get in touch with us and we'll find a solution)</li>
 <li>Notification of acceptance: late March 2027</li>
 
 <br>
