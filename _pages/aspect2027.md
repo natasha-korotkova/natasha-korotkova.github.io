@@ -12,8 +12,8 @@ nav: false
 
 <p><b>When</b>: May 20--21, 2027</p>
 
-<p><b>Where</b>: Utrecht University, the Netherlands</p>
-<p><b>Submission deadline:</b> February 20, 2027; please submit early or otherwise get in touch with us if you need a visa!</p>
+<p><b>Where</b>: Utrecht University, Netherlands</p>
+<p><b>Submission deadline:</b> February 22, 2027; please submit early or otherwise get in touch with us if you need a visa!</p>
 
 <br>
 
