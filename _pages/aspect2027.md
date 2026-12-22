@@ -20,7 +20,7 @@ nav: false
 <p>This workshop, financially supported by the <a href="https://vanriemsdijkfoundation.org/">Van Riemsdijk Foundation</a>, is devoted to the lexical aspect of attitude predicates. It addresses the issues related to
 the event-structural properties of verbs like “believe” and seeks to understand how these properties link,
 on the one hand, to the building blocks of attitudinal meaning (e.g., modality) and, on the other, to their
-syntax (e.g., argument structure and complement selection). With few exceptions, this topic has remained under the radar both in the vast literatures on
+syntax (e.g., argument structure and complement selection). With few exceptions (Anand and Korotkova 2024, 2026; Bondarenko et al 2024; Korotkova and Anand 2024, submitted; Özyıldız 2021; Rawlins and White 2019; Zuchewicz 2020, 2026), this topic has remained under the radar both in the vast literatures on
 aspect and on propositional attitude reports. The workshop, the first of its kind, aims at redressing this
 gap. Attitude verbs are fascinating not only because of their complex syntax and semantics, but also
 because they are verbs, and as such should be studied in a broader context of ordinary, non-attitude
@@ -28,7 +28,7 @@ predicates. Our goal for the workshop is to uncover new work in the area by asse
 working on attitudinal meaning from this less common angle, with special priority given to work in
 progress from junior colleagues (it can be you!). Come join us in Utrecht!</p>
 
-<p>Important: we have some funds to support travel and accommodation for junior researchers, especially for those coming from
+<p><b>Important</b>: we have some funds to support travel and accommodation for junior researchers, especially for those coming from
 outside of Western Europe. Please don't hesitate to get in touch closer to the date to discuss this!</p>
 
 <br>
@@ -47,19 +47,19 @@ outside of Western Europe. Please don't hesitate to get in touch closer to the d
 on the material of an array of languages (Georgian, Koryak, Navajo, Nez Perce, Turkish, to name a few)
 and pays serious attention to the interaction between verb meaning and the syntactic shape of the
 complement, with a special focus on issues such as mood choice, syntax-driven meaning alternations,
-and question embedding. This line of research seeks to identify broad
+and question embedding (Bondarenko 2020, 2023; Özyıldız 2017; Özyıldız and Uegaki submitted; Portner 1997; Portner and Rubinstein 2020; Uegaki 2022). This line of research seeks to identify broad
 classes within attitude predicates and to establish correlations between their different properties, and resulted in the creation of several
-databases annotated for syntactic and semantic features. However, this fruitful research agenda is largely
+databases annotated for syntactic and semantic features (e.g., White and Rawlins 2016, An and White 2020; Özyıldız et al. 2023; Stiebels et al. 2024). However, this fruitful research agenda is largely
 disconnected from the vast body of work within lexical semantics on the nature of verbal meaning.</p>
 
-<p>Even since the early days of lexical semantics and up to its more modern versions, one of the central lines of inquiry has been to identify natural classes within different lexical categories and to connect nuances of word meaning to a more general conceptual architecture and
+<p>Even since the early days of lexical semantics and up to its more modern versions (e.g., Pustejovsky 1995), one of the central lines of inquiry has been to identify natural classes within different lexical categories and to connect nuances of word meaning to a more general conceptual architecture and
 extralinguistic reality, with an eye of determining building blocks of both language and cognition. In particular, there is a
 well-established tradition of examining verb classes and parameterizing their linguistic differences via the
-concepts they lexicalize. Particular attention is paid to grammatical alternations and the underlying differences in argument structure and event structure. Lexical aspect, or Aktionsart, has played a key role in the development of verbal semantics. It
+concepts they lexicalize. Particular attention is paid to grammatical alternations and the underlying differences in argument structure and event structure (Beavers and Koontz-Garboden 2020; Levin 1993; Levin and Rappaport Hovav 1995; Ramchand 2011). Lexical aspect, or Aktionsart, has played a key role in the development of verbal semantics (Dowty 1979, 1991). It
 is essential for grouping verbs into meaningful categories, and is instrumental in understanding the
 language-reality mapping and the conceptual underpinnings of verbal meaning. However,
 most of these debates focus on verbs that do not take clausal predicates, as attitude predicates have
-been largely excluded from these lively discussions,
+been largely excluded from these lively discussions (though see Copley and Mari 2021; Grimshaw 2015),
 to the detriment to a proper understanding both of aspectual classes and of attitudes.</p>
   
 <p>Summing up, the aspectual properties of attitude predicates and any possible connections between the
@@ -80,14 +80,16 @@ verbs of knowledge, belief, desire);</li>
 <li>event composition of attitudes as a window on their argument structure;</li>
 <li>cross-linguistic comparison.</li>
 
+
 </details>
 
 <details> <summary>Practical information about submissions</summary> <br> 
   
   <p><b>Important dates:</b></p>
 <br>
-<li>Submission deadline: February 20, 2027</li>
-<li>Early bird submission deadline: if you need a visa, submit as early as you can, the portal will be open, and we will process your submissions more quickly (or just get in touch with us and we'll find a solution)</li>
+<li>Submission: email to aspectandattitudes@proton.me</li>
+<li>Вeadline: February 22, 2027</li>
+<li>Early bird deadline: if you need a visa, submit as early as you can, and we promise to process your submissions more quickly (or just get in touch with us and we'll find a solution)</li>
 <li>Notification of acceptance: late March 2027</li>
 
 <br>
@@ -96,7 +98,7 @@ verbs of knowledge, belief, desire);</li>
 
 <p>We explicitly welcome work in progress! Furthermore, even if you have submitted to a major conference in semantics, you still can, and are in fact encouraged, to submit to this workshop. Our main goal is to build a platform for researchers interested in aspect and attitudes, and in intersections of logical and lexical semantics.</p>
 
-<p>We anticipate having eight to ten refereed talks, with the possibility of a poster session. All submissions must be made through OpenReview. If you’re planning to submit, please make sure you create an OpenReview account in advance if you don’t have it yet, as it takes a bit of time.
+<p>We anticipate having eight to ten refereed talks, with the possibility of a poster session. All submissions must be sent via email to aspectandattitudes@proton.me as .pdf files. All submitted papers must be anonymous. In the body of the email, please include the following information: name(s), affiliation(s), and career stage(s).
 </p>
   
  <p>Abstracts can have up to two pages of main text, with an optional third page exclusively for figures, tables, and fully glossed and translated example sentences in languages other than English.  Authors should exercise good judgment when formatting their abstracts: we don't impose any specific formatting constraints, but we expect abstracts to be readable in a comfortable manner (if we can’t read it, we can’t review it).  Authors are welcome to include only selected references, skipping bibliographic information about well-known classics in the field.</p>
