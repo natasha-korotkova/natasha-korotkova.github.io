@@ -42,6 +42,8 @@ outside of Western Europe. Please don't hesitate to get in touch closer to the d
 <li><a href="https://www.uni-leipzig.de/personenprofil/mitarbeiter/juniorprof-dr-karolina-zuchewicz">Karolina Zuchewicz</a> (Leipzig)</li>
 
 <br>
+<p>The full list of references is <a href="https://natasha-korotkova.github.io/files/aspect&attitudes2027-refs.pdf">here</a>.</p>
+<br>
 
 <details><summary>Detailed description</summary><br>
 
@@ -71,7 +73,7 @@ English. More generally, formal semantics on the one hand and lexical semantics 
 advancing in parallel without much interaction. By bringing the importance of the lexical facets of attitude
 predicates to the fore, we also hope to bring those two branches of linguistics closer together.</p>
 
-<p>The full list of references is <a href="https://natasha-korotkova.github.io/files/aspect&attitudes2027-refs.pdf">here</a>. We welcome contributions addressing the following topics (the list is non-exhaustive):</p>
+<p>We welcome contributions addressing the following topics (the list is non-exhaustive):</p>
 
 <br>
 
