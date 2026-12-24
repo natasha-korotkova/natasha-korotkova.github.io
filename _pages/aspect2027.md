@@ -19,8 +19,7 @@ nav: false
 
 
 
-<p>This workshop, financially supported by the <a href="https://vanriemsdijkfoundation.org/">Van Riemsdijk Foundation</a> (under donation VRF‐
-WS‐2026‐13), is devoted to the lexical aspect of attitude predicates. It addresses the issues related to
+<p>This workshop, financially supported by the <a href="https://vanriemsdijkfoundation.org/">Van Riemsdijk Foundation</a> (under donation VRF‐WS‐2026‐13), is devoted to the lexical aspect of attitude predicates. It addresses the issues related to
 the event-structural properties of verbs like “believe” and seeks to understand how these properties link,
 on the one hand, to the building blocks of attitudinal meaning (e.g., modality) and, on the other, to their
 syntax (e.g., argument structure and complement selection). With few exceptions (Anand and Korotkova 2024, 2026; Bondarenko et al 2024; Korotkova and Anand 2024, submitted; Özyıldız 2021; Rawlins and White 2019; Zuchewicz 2020, 2026), this topic has remained under the radar both in the vast literatures on
@@ -72,7 +71,7 @@ English. More generally, formal semantics on the one hand and lexical semantics 
 advancing in parallel without much interaction. By bringing the importance of the lexical facets of attitude
 predicates to the fore, we also hope to bring those two branches of linguistics closer together.</p>
 
-<p>We welcome contributions addressing the following topics (the list is non-exhaustive):</p>
+<p>The full list of references is <a href="https://natasha-korotkova.github.io/files/aspect&attitudes2027-refs.pdf">here</a>. We welcome contributions addressing the following topics (the list is non-exhaustive):</p>
 
 <br>
 
@@ -84,9 +83,6 @@ verbs of knowledge, belief, desire);</li>
 <li>cross-linguistic comparison.</li>
 
 <br>
-
-<p>The full list of references is <a href="https://natasha-korotkova.github.io/files/aspect&attitudes2027-refs.pdf">here</a>.</p>
-
 
 </details>
 
