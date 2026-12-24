@@ -13,9 +13,11 @@ nav: false
 <p><b>When</b>: May 20--21, 2027</p>
 
 <p><b>Where</b>: Utrecht University, Netherlands</p>
-<p><b>Submission deadline:</b> February 22, 2027; please submit early or otherwise get in touch with us if you need a visa!</p>
+<p><b>Submission deadline:</b> February 22, 2027, anywhere on Earth; please submit early or otherwise get in touch with us if you need a visa!</p>
 
 <br>
+
+
 
 <p>This workshop, financially supported by the <a href="https://vanriemsdijkfoundation.org/">Van Riemsdijk Foundation</a> (under donation VRF‐
 WS‐2026‐13), is devoted to the lexical aspect of attitude predicates. It addresses the issues related to
@@ -50,7 +52,7 @@ and pays serious attention to the interaction between verb meaning and the synta
 complement, with a special focus on issues such as mood choice, syntax-driven meaning alternations,
 and question embedding (Bondarenko 2020, 2023; Özyıldız 2017; Özyıldız and Uegaki submitted; Portner 1997; Portner and Rubinstein 2020; Uegaki 2022). This line of research seeks to identify broad
 classes within attitude predicates and to establish correlations between their different properties, and resulted in the creation of several
-databases annotated for syntactic and semantic features (e.g., White and Rawlins 2016, An and White 2020; Özyıldız et al. 2023; Stiebels et al. 2024). However, this fruitful research agenda is largely
+databases annotated for syntactic and semantic features (e.g., An and White 2020; Özyıldız et al. 2023; Stiebels et al. 2024, White and Rawlins 2020). However, this fruitful research agenda is largely
 disconnected from the vast body of work within lexical semantics on the nature of verbal meaning.</p>
 
 <p>Even since the early days of lexical semantics and up to its more modern versions (e.g., Pustejovsky 1995), one of the central lines of inquiry has been to identify natural classes within different lexical categories and to connect nuances of word meaning to a more general conceptual architecture and
@@ -60,7 +62,7 @@ concepts they lexicalize. Particular attention is paid to grammatical alternatio
 is essential for grouping verbs into meaningful categories, and is instrumental in understanding the
 language-reality mapping and the conceptual underpinnings of verbal meaning. However,
 most of these debates focus on verbs that do not take clausal predicates, as attitude predicates have
-been largely excluded from these lively discussions (though see Copley and Mari 2021; Grimshaw 2015),
+been largely excluded from these lively discussions (though see Copley and Mari 2022; Grimshaw 2015),
 to the detriment to a proper understanding both of aspectual classes and of attitudes.</p>
   
 <p>Summing up, the aspectual properties of attitude predicates and any possible connections between the
@@ -81,6 +83,10 @@ verbs of knowledge, belief, desire);</li>
 <li>event composition of attitudes as a window on their argument structure;</li>
 <li>cross-linguistic comparison.</li>
 
+<br>
+
+<p>**References**: An, H. Y. and A. S. White (2020). The lexical and grammatical sources of neg-raising inferences. _Society for Computation in Linguistics_. Anand, P. and N. Korotkova (2024). Facts, intentions, questions: English “come-to-know” predicates in deliberative environments. _Proceedings of the 24th Amsterdam Colloquium_. Anand, P. and N. Korotkova (2026). How event structure determines content backgrounding: The case of subjective find. _Proceedings of the 25th Amsterdam Colloquium_. Beavers, J. and A. Koontz-Garboden (2020). The Roots of Verbal Meaning. OUP. Bondarenko, T. (2020). Factivity from pre-existence: Evidence from Barguzin Buryat. Glossa. Bondarenko, T. (2023). Factivity-alternating attitude verbs in Azeri. Languages. Bondarenko, T. et al (2024). Thinking statively and dynamically: A view from Georgian. Proceedings of the 24th Amsterdam Colloquium. Copley, B. and A. Mari (2022). Forbid is not order not. NELS 52. Dowty, D. (1991). Thematic proto-roles and argument selection. Language. Dowty, D. (1979). Word Meaning and Montague Grammar. D. Reidel. Grimshaw, J. (2015). The light verbs Say and SAY. Structures in the Mind: Essays on Language, Music, and Cognition. Korotkova, N. and P. Anand (2024). Today we learned: English ‘come-to-know’ attitudes as a natural class. Ms. Korotkova, N. and P. Anand (submitted). Refining find. Ms.  Levin, B. (1993). English Verb Classes and Alternations. University of Chicago Press. Levin, B. and M. Rappaport-Hovav (1995). Unaccusativity. MIT Press. Özyıldız, D. (2017). Attitude reports with and without true belief. SALT 27. Özyıldız, D. (2021). The Event Structure of Attitudes. Ph. D. thesis, UMass, Amherst. Özyıldız, D. et al (2023). A crosslinguistic database for combinatorial and semantic properties of attitude predicates. SIGTYP 2023. Özyıldız, D. and W. Uegaki (Submitted). Clauses can be modifiers, or arguments: Evidence from alternations in factivity and answer-orientedness in Turkish and Japanese.  Portner, P. (1997). The semantics of mood, complementation and conversational force. Natural Language Semantics. Portner, P. and A. Rubinstein (2020). Desire, belief, and semantic composition: variation in mood selection with desire predicates. Natural Language Semantics. Pustejovsky, J. (1995). The Generative Lexicon. MIT Press. Ramchand, G. C. (2011). Verb Meaning and the Lexicon: A First Phase Syntax. CUP. Rawlins, K. and A. White (2019). Question agnosticism and change of state. Sinn und Bedeutung 21. Stiebels, B., et al (2024). ZAS Database of Clause-embedding Predicates, release 1.1 (july, 2024). Uegaki, W. (2022). Question-orientedness and the Semantics of Clausal Complementation. Springer. Zuchewicz, K. (2020). On the Veridicality of Perfective Clause-embedding Verbs in Polish: A Uniﬁed Aspect-based Analysis of Incremental Theme Verbs With Nominal and Propositional Complements. Ph. D. thesis, Humboldt University, Berlin. Zuchewicz, K. (2026). Compositional incrementality based on Polish reveal-type verbs and verbal nouns. Languages.</p>
+
 
 </details>
 
@@ -88,7 +94,7 @@ verbs of knowledge, belief, desire);</li>
   
   <p><b>Key dates:</b></p>
 <br>
-<li>Submission deadline: February 22, 2027</li>
+<li>Submission deadline: February 22, 2027; anywhere on Earth</li>
 <li>Early bird submission deadline: if you need a visa, submit as early as you can, and we promise to process your submissions more quickly (or just get in touch with us and we'll find a solution)</li>
 <li>Notification of acceptance: late March 2027</li>
 
